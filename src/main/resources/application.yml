@@ -1,0 +1,17 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: ms-spring-webflux-nosql
+  data:
+    mongodb:
+      uri: mongodb+srv://lucianaruizcahuas_db_user:BJ5WwNXuP29fWZgr@cluster0.lbifc5e.mongodb.net/13_Luciana_ruiz?retryWrites=true&w=majority
+
+# Configuración para Swagger UI (springdoc-openapi)
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html          # URL donde aparece Swagger → http://localhost:8081/swagger-ui.html
+    enabled: true                   # Asegura que esté activado
+  api-docs:
+    path: /v3/api-docs              # Ruta del JSON OpenAPI (útil para verificar)
